@@ -1,5 +1,4 @@
-<h2>Senior Frontend Engineer</h2>
+<h2>Senior Software Engineer</h2>
 
-<p>Senior Frontend Engineer with 10 years of experience building scalable product interfaces and modern web applications.</p>
-<p>Focused on frontend architecture, design systems, performance, and reliable user experiences.</p>
-<p>I enjoy building products that are fast, maintainable, accessible, and easy for teams to evolve.</p>
+<p>I'm a Senior Software Engineer with ten years of experience.</p>
+<p>I build products across the stack, from thoughtful interfaces to reliable APIs and infrastructure. I care about how things are built, how they work, and how they feel to use.</p>
